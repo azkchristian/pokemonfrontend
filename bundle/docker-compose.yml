@@ -1,0 +1,23 @@
+version: "3.3"
+services:
+  api:
+    build:
+      context: .
+      dockerfile: prod.Dockerfile
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+
+  db:
+    image: mysql:8.0
+    environment:
+      - MYSQL_DATABASE=pc_pokemon
+      - MYSQL_ROOT_PASSWORD=root
+    ports:
+      - "3306:3306" 
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  db:

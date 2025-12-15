@@ -1,0 +1,220 @@
+@import "tailwindcss";
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #f9fafb;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(167, 139, 250, 0.32) 0, transparent 55%),
+    radial-gradient(circle at 100% 0%, rgba(248, 180, 217, 0.25) 0, transparent 55%),
+    radial-gradient(circle at 0% 100%, rgba(125, 211, 252, 0.24) 0, transparent 55%),
+    #050816;
+}
+
+.bg-slate-900,
+.bg-slate-800 {
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.92),
+    rgba(30, 64, 175, 0.55),
+    rgba(129, 140, 248, 0.45)
+  );
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 0 20px rgba(129, 140, 248, 0.35),
+    0 0 38px rgba(248, 180, 217, 0.3);
+}
+
+.bg-slate-800.header-bg,
+.bg-slate-900.header-bg {
+  background: linear-gradient(
+    90deg,
+    rgba(15, 23, 42, 0.9),
+    rgba(129, 140, 248, 0.7),
+    rgba(248, 180, 217, 0.55)
+  );
+  box-shadow:
+    0 0 26px rgba(129, 140, 248, 0.55);
+}
+
+.text-slate-300,
+.text-slate-400 {
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.text-slate-900 {
+  color: #020617;
+}
+
+.bg-yellow-400 {
+  background: linear-gradient(
+    135deg,
+    #f97316,
+    #fbbf24,
+    #f9a8d4
+  );
+  color: #020617;
+  box-shadow:
+    0 0 20px rgba(251, 191, 36, 0.6),
+    0 0 36px rgba(248, 180, 217, 0.5);
+  border-radius: 9999px;
+  border: 1px solid rgba(250, 250, 250, 0.2);
+}
+
+.bg-yellow-400:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+.bg-blue-500 {
+  background: linear-gradient(
+    135deg,
+    #38bdf8,
+    #6366f1
+  );
+  color: #020617;
+  box-shadow:
+    0 0 18px rgba(56, 189, 248, 0.7);
+  border-radius: 9999px;
+}
+
+.text-red-300,
+.text-red-200 {
+  color: #fecaca;
+}
+
+input,
+select,
+textarea {
+  border-radius: 0.9rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.88));
+  padding: 0.6rem 0.9rem;
+  color: #e5e7eb;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: rgba(248, 180, 217, 0.85);
+  box-shadow:
+    0 0 14px rgba(248, 180, 217, 0.7),
+    0 0 30px rgba(129, 140, 248, 0.55);
+}
+
+.bg-red-900\/40 {
+  background-color: rgba(127, 29, 29, 0.55);
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+    filter: blur(7px);
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateY(0px);
+  }
+}
+
+.fade-in {
+  animation: fadeInSoft 0.5s ease forwards;
+}
+
+.soft-glow {
+  box-shadow:
+    0 0 26px rgba(129, 140, 248, 0.45),
+    0 0 52px rgba(248, 180, 217, 0.35);
+}
+
+.soft-glow-hover:hover {
+  box-shadow:
+    0 0 34px rgba(129, 140, 248, 0.7),
+    0 0 65px rgba(248, 180, 217, 0.6);
+  transform: translateY(-1px);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+
+.bg-slate-900\/80 {
+  background: linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.9),
+    rgba(30, 64, 175, 0.55),
+    rgba(129, 140, 248, 0.4)
+  );
+}
